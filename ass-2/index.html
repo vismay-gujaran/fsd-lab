@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+
+<!-- Internal CSS -->
+<style>
+    body{
+        background-image:url("https://images.unsplash.com/photo-1523580846011-d3a5bc25702b");
+        background-size:cover;
+        background-position:center;
+    }
+
+    h2{
+        color:darkblue;
+        text-align:center;
+    }
+
+    #formSection{
+        background:white;
+        padding:20px;
+        margin-top:30px;
+        border-radius:10px;
+    }
+
+    .customTable{
+        border:2px solid black;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container-fluid">
+<a class="navbar-brand" href="#">College Portal</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navMenu">
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Services</a>
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="#">Registration</a></li>
+<li><a class="dropdown-item" href="#">Courses</a></li>
+</ul>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="https://www.google.com" target="_blank">External Link</a>
+</li>
+
+</ul>
+</div>
+</div>
+</nav>
+
+<div class="container">
+
+<h2 class="mt-4">Student Registration Form</h2>
+
+<!-- Image -->
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png"
+class="img-fluid d-block mx-auto" width="150">
+
+<!-- Paragraph -->
+<p class="text-center">
+Fill the form below to enroll in the course.
+</p>
+
+<!-- List -->
+<ul>
+<li>Computer Science</li>
+<li>Mechanical</li>
+<li>Electronics</li>
+</ul>
+
+<!-- Table -->
+<table class="table table-bordered customTable">
+<tr><th>Course</th><th>Duration</th></tr>
+<tr><td>Web Development</td><td>6 Months</td></tr>
+<tr><td>AI/ML</td><td>8 Months</td></tr>
+</table>
+
+<!-- Form -->
+<div id="formSection">
+<form>
+
+<div class="mb-3">
+<label>Name</label>
+<input type="text" class="form-control" style="border:2px solid blue;"> <!-- Inline CSS -->
+</div>
+
+<div class="mb-3">
+<label>Email</label>
+<input type="email" class="form-control">
+</div>
+
+<div class="mb-3">
+<label>Course</label>
+<select class="form-select">
+<option>Web Development</option>
+<option>AI/ML</option>
+<option>Cyber Security</option>
+</select>
+</div>
+
+<div class="mb-3">
+<label>Gender</label><br>
+<input type="radio" name="g"> Male
+<input type="radio" name="g"> Female
+</div>
+
+<button class="btn btn-primary">Submit</button>
+
+</form>
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
