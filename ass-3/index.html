@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js" defer></script>
+</head>
+
+<body>
+
+<h2 id="title">Student Registration Form</h2>
+
+<form id="regForm">
+
+Username: <input type="text" id="username"><br><br>
+Email: <input type="text" id="email"><br><br>
+Phone: <input type="text" id="phone"><br><br>
+Password: <input type="password" id="password"><br><br>
+Confirm Password: <input type="password" id="confirm"><br><br>
+
+<button type="button" id="submitBtn" onclick="validateForm()">Register</button>
+
+</form>
+
+<br>
+
+<img id="image" src="https://via.placeholder.com/150">
+
+<br><br>
+
+<button id="changeImg">Change Image</button>
+<button id="deleteNode">Delete Title</button>
+
+<p id="msg"></p>
+
+</body>
+</html>
